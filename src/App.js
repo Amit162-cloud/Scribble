@@ -8,7 +8,6 @@ import SignUpPage from './pages/SignUpPage';
 import LoginPage from './pages/LoginPage';
 import DesignersPage from './pages/DesignersPage';
 import ServicesPage from './pages/ServicesPage';
-import GenericPage from './pages/GenericPage';
 import ProPage from './pages/ProPage';
 import CreatePage from './pages/CreatePage';
 import MessagesPage from './pages/MessagesPage';

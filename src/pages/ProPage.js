@@ -1,12 +1,10 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Check, Zap, Crown, Star, TrendingUp, Users, Shield, Sparkles } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import './ProPage.css';
 
 const ProPage = () => {
-  const navigate = useNavigate();
   const [billingCycle, setBillingCycle] = useState('yearly');
 
   const plans = [
