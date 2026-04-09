@@ -1,0 +1,251 @@
+.project-brief-page {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.project-brief-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 100px 40px 60px;
+}
+
+.brief-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.brief-icon {
+  color: #ea4c89;
+  margin-bottom: 20px;
+}
+
+.brief-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.brief-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.brief-form {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-section {
+  margin-bottom: 32px;
+}
+
+.form-section:last-child {
+  margin-bottom: 0;
+}
+
+.form-label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.form-description {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 15px;
+  color: #1a1a1a;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #ea4c89;
+  box-shadow: 0 0 0 4px rgba(234, 76, 137, 0.1);
+}
+
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-select {
+  cursor: pointer;
+  background: white;
+}
+
+.budget-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.budget-option {
+  padding: 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.budget-option:hover {
+  border-color: #ea4c89;
+}
+
+.budget-option.selected {
+  border-color: #ea4c89;
+  background: #fef2f7;
+}
+
+.budget-option-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.budget-option-range {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.timeline-options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.timeline-option {
+  padding: 12px 24px;
+  border: 2px solid #e5e7eb;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.timeline-option:hover {
+  border-color: #ea4c89;
+  color: #ea4c89;
+}
+
+.timeline-option.selected {
+  background: linear-gradient(135deg, #ea4c89 0%, #f082ac 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.file-upload-area {
+  border: 2px dashed #e5e7eb;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-upload-area:hover {
+  border-color: #ea4c89;
+  background: #fef2f7;
+}
+
+.upload-icon {
+  color: #ea4c89;
+  margin-bottom: 16px;
+}
+
+.upload-text {
+  font-size: 16px;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.upload-hint {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.form-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.btn-submit,
+.btn-save-draft {
+  flex: 1;
+  padding: 16px 32px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, #ea4c89 0%, #f082ac 100%);
+  color: white;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(234, 76, 137, 0.3);
+}
+
+.btn-save-draft {
+  background: white;
+  color: #6b7280;
+  border: 2px solid #e5e7eb;
+}
+
+.btn-save-draft:hover {
+  border-color: #ea4c89;
+  color: #ea4c89;
+}
+
+@media (max-width: 768px) {
+  .project-brief-container {
+    padding: 80px 20px 40px;
+  }
+
+  .brief-title {
+    font-size: 36px;
+  }
+
+  .brief-form {
+    padding: 24px;
+  }
+
+  .budget-options {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+}

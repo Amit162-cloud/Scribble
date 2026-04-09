@@ -1,0 +1,219 @@
+.playoffs-page {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.playoffs-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 100px 40px 60px;
+}
+
+.playoffs-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.playoffs-icon {
+  color: #ea4c89;
+  margin-bottom: 20px;
+}
+
+.playoffs-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.playoffs-subtitle {
+  font-size: 18px;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.playoffs-filters {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.playoffs-filter-btn {
+  padding: 10px 24px;
+  border: 2px solid #e5e7eb;
+  background: white;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.playoffs-filter-btn:hover {
+  border-color: #ea4c89;
+  color: #ea4c89;
+}
+
+.playoffs-filter-btn.active {
+  background: linear-gradient(135deg, #ea4c89 0%, #f082ac 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.playoffs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 30px;
+}
+
+.playoff-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.playoff-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.playoff-image {
+  width: 100%;
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.playoff-status-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+.playoff-prize-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 8px 16px;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.playoff-content {
+  padding: 24px;
+}
+
+.playoff-category {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ea4c89;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.playoff-title-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.playoff-description {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.playoff-meta {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.playoff-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.playoff-meta-item svg {
+  color: #9ca3af;
+}
+
+.join-playoff-btn {
+  width: 100%;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #ea4c89 0%, #f082ac 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.join-playoff-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(234, 76, 137, 0.3);
+}
+
+.join-playoff-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 1200px) {
+  .playoffs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .playoffs-container {
+    padding: 80px 20px 40px;
+  }
+
+  .playoffs-title {
+    font-size: 36px;
+  }
+
+  .playoffs-subtitle {
+    font-size: 16px;
+  }
+
+  .playoffs-grid {
+    grid-template-columns: 1fr;
+  }
+}
